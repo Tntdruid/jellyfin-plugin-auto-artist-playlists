@@ -178,6 +178,18 @@ Languages without a block fall back to English.
 
 ---
 
+<!-- jellyfin-projects:start -->
+## More Jellyfin projects / Flere Jellyfin-projekter
+
+| | 🇬🇧 | 🇩🇰 |
+|---|---|---|
+| [Jellyfin Music Stats](https://github.com/Tntdruid/jellyfin-music-stats) | Home Assistant add-on with music listening stats: top lists, genres, moods, Wrapped | Home Assistant-add-on med lyttestatistik for musik: top-lister, genrer, humør, Wrapped |
+| [Jellyfin Video Stats](https://github.com/Tntdruid/jellyfin-video-stats) | Home Assistant add-on with viewing stats for movies, series and YouTube videos: progress, binges, transcoding, Wrapped | Home Assistant-add-on med seerstatistik for film, serier og YouTube-videoer: fremdrift, binge, transcoding, Wrapped |
+| [Episode Title Fixer](https://github.com/Tntdruid/jellyfin-plugin-episode-title-fixer) | Jellyfin plugin that replaces placeholder episode titles like "Episode 11" with the original title | Jellyfin-plugin, der erstatter pladsholdere som "Afsnit 11" med afsnittets originale titel |
+<!-- jellyfin-projects:end -->
+
+---
+
 ## License / Licens
 
 [GPL-3.0](LICENSE)
