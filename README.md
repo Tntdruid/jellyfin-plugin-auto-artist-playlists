@@ -187,6 +187,7 @@ Languages without a block fall back to English.
 | [Jellyfin Video Stats](https://github.com/Tntdruid/jellyfin-video-stats) | Home Assistant add-on with viewing stats for movies, series and YouTube videos: progress, binges, transcoding, Wrapped | Home Assistant-add-on med seerstatistik for film, serier og YouTube-videoer: fremdrift, binge, transcoding, Wrapped |
 | [Episode Title Fixer](https://github.com/Tntdruid/jellyfin-plugin-episode-title-fixer) | Jellyfin plugin that replaces placeholder episode titles like "Episode 11" with the original title | Jellyfin-plugin, der erstatter pladsholdere som "Afsnit 11" med afsnittets originale titel |
 | [Tonefin](https://github.com/Tntdruid/tonefin) | Windows music player for Jellyfin that always reports what you play, so stats and plugins see every listen | Musikafspiller til Windows til Jellyfin, der altid rapporterer, hvad du spiller, så statistik og plugins ser hver lytning |
+| [TvFin](https://github.com/Tntdruid/TvFin) | Minimal Jellyfin player for Samsung Tizen TVs: Quick Connect, resume where you left off, chapters, subtitles, auto-play next episode | Minimal Jellyfin-afspiller til Samsung Tizen-TV: Quick Connect, fortsæt hvor du slap, kapitler, undertekster, automatisk næste afsnit |
 <!-- jellyfin-projects:end -->
 
 ---
